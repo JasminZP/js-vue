@@ -1,25 +1,25 @@
 
 <!DOCTYPE html>
-<html lang="uk">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Реєстрація</title>
+    <title>Registration</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
 <main class="card">
-    <h1>Створити акаунт</h1>
-    <p class="subtitle">Приєднуйся до нас!</p>
+    <h1>Stvoriti akkaunt</h1>
+    <p class="subtitle">Priednausia do nas, gordosti rayonu!!!</p>
 
     <form id="register-form">
 
         <div class="field">
-            <label for="username">Ім'я користувача</label>
+            <label for="username">Ima koristuvacha</label>
             <input type="text" id="username"
                    autocomplete="username"
-                   placeholder="Наприклад, Іван">
+                   placeholder="Napriklad, Ivan">
             <small id="username-error" class="error"></small>
         </div>
 
@@ -32,17 +32,14 @@
         </div>
 
         <div class="field">
-            <label for="password">Пароль</label>
+            <label for="password">Parol</label>
 
             <div class="password-row">
                 <input type="password" id="password"
                        autocomplete="new-password"
-                       placeholder="Мінімум 8 символів">
-
+                       placeholder="Minimum 8 simvoliv">
                 <button id="toggle-password"
-                        class="toggle" type="button">
-                    Показати
-                </button>
+                        class="toggle" type="button">👁</button>
             </div>
 
             <small id="password-error" class="error"></small>
@@ -51,37 +48,34 @@
                 <div id="strength-bar"></div>
             </div>
 
-            <small id="strength-text">Надійність пароля</small>
+            <small id="strength-text">Nadiynist parolya</small>
         </div>
 
         <div class="field">
-            <label for="confirm-password">Повторити пароль</label>
-
+            <label for="confirm-password">Povtorit parol</label>
             <input type="password" id="confirm-password"
                    autocomplete="new-password"
-                   placeholder="Повторіть пароль">
-
-            <small id="confirmpassword-error" class="error"></small>
+                   placeholder="Povtorit parol">
+            <small id="confirm-password-error" class="error"></small>
         </div>
 
         <div class="field">
             <label class="terms">
                 <input id="terms" type="checkbox">
-                Погоджуюся з правилами користування особистими даними
+                Pogodjuyusa z pravilami koristuvanya osobistih danih
             </label>
-
             <small id="terms-error" class="error"></small>
         </div>
 
         <button class="submit" type="submit">
-            Зареєструватися
+            Zareyestruvatisya
         </button>
 
-        <p id="results"></p>
+        <p id="result"></p>
 
     </form>
 </main>
 
-<script src="script.js"></script>
+<script src="script.js" defer></script>
 </body>
 </html>

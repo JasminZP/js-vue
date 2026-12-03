@@ -1,3 +1,4 @@
+
 * {
     box-sizing: border-box;
     margin: 0;
@@ -5,6 +6,7 @@
     text-decoration: none;
     list-style: none;
 }
+
 body {
     min-height: 100vh;
     display: flex;
@@ -14,6 +16,7 @@ body {
     background: linear-gradient(135deg, #4d1777 0%, #7c03d8 100%);
     color: white;
 }
+
 .card {
     width: 100%;
     max-width: 500px;
@@ -23,24 +26,28 @@ body {
     border-radius: 10px;
     box-shadow: 0 20px 60px #02377c;
 }
+
 h1 {
     margin: 12px 0 6px;
     font-size: 30px;
 }
+
 .subtitle {
     color: #2b7efe;
     margin: 0 0 25px;
 }
+
 .field {
     margin-bottom: 25px;
 }
+
 label {
     display: block;
     font-size: 12px;
     margin-bottom: 10px;
 }
 
-input:not([type = 'checkbox']) {
+input:not([type="checkbox"]) {
     width: 100%;
     border: 1px solid #5EEAE0;
     padding: 10px;
@@ -48,22 +55,36 @@ input:not([type = 'checkbox']) {
     font-size: 15px;
 }
 
-input:focus-visible, button:focus-visible {
-    outline: 2px solid #066ffa;
+input:focus-visible,
+button:focus-visible {
+    outline: 2px solid #5EEAE0;
+    outline-offset: 2px;
 }
+
+input.valid {
+    border: 2px solid #20d879;
+}
+
+input.invalid {
+    border: 2px solid red;
+}
+
 .error {
     display: block;
     min-height: 15px;
     margin-top: 5px;
-    color: red;
+    color: #ffaaaa;
     font-size: 12px;
 }
+
 .password-row {
     position: relative;
 }
+
 .password-row input {
     padding-right: 50px;
 }
+
 .toggle {
     position: absolute;
     right: 3px;
@@ -75,27 +96,33 @@ input:focus-visible, button:focus-visible {
     background: #052551;
     cursor: pointer;
 }
+
 .strength-track {
     height: 5px;
     background: #4446F8;
     border-radius: 5px;
     overflow: hidden;
-    margin: 5px 0 5px;
+    margin: 5px 0;
 }
-.strength-bar {
+
+#strength-bar {
     height: 100%;
-    width: 100%;
-    transition: width 0.2s;
+    width: 0%;
+    background: red;
+    transition: width 0.2s, background 0.2s;
 }
+
 #strength-text {
-    color: darkgreen;
+    color: white;
     font-size: 12px;
 }
+
 .terms {
     display: flex;
     align-items: center;
     gap: 10px;
 }
+
 .submit {
     width: 100%;
     padding: 10px;
@@ -106,14 +133,17 @@ input:focus-visible, button:focus-visible {
     font-weight: bold;
     cursor: pointer;
 }
+
 .submit:hover {
     background: #066ffa;
 }
+
 #result {
-    color: #b54be9;
+    color: #baffd0;
     font-size: 15px;
     margin: 15px 0 0;
 }
+
 #result:empty {
     display: none;
 }
